@@ -1,6 +1,6 @@
 import tkinter as tk
 from tkinter import ttk
-import usernamecheck 
+import usernamecheck
 import passwordcheck
 import detailscorrect
 resultswindowtext = ""
